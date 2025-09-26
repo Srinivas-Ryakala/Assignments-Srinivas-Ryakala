@@ -1,0 +1,14 @@
+C:\Users\Srinivas Ryakala\Desktop\dotnetcodes\ParaOut\ParaOut\bin\Debug\net9.0\ParaOut.exe
+C:\Users\Srinivas Ryakala\Desktop\dotnetcodes\ParaOut\ParaOut\bin\Debug\net9.0\ParaOut.deps.json
+C:\Users\Srinivas Ryakala\Desktop\dotnetcodes\ParaOut\ParaOut\bin\Debug\net9.0\ParaOut.runtimeconfig.json
+C:\Users\Srinivas Ryakala\Desktop\dotnetcodes\ParaOut\ParaOut\bin\Debug\net9.0\ParaOut.dll
+C:\Users\Srinivas Ryakala\Desktop\dotnetcodes\ParaOut\ParaOut\bin\Debug\net9.0\ParaOut.pdb
+C:\Users\Srinivas Ryakala\Desktop\dotnetcodes\ParaOut\ParaOut\obj\Debug\net9.0\ParaOut.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Srinivas Ryakala\Desktop\dotnetcodes\ParaOut\ParaOut\obj\Debug\net9.0\ParaOut.AssemblyInfoInputs.cache
+C:\Users\Srinivas Ryakala\Desktop\dotnetcodes\ParaOut\ParaOut\obj\Debug\net9.0\ParaOut.AssemblyInfo.cs
+C:\Users\Srinivas Ryakala\Desktop\dotnetcodes\ParaOut\ParaOut\obj\Debug\net9.0\ParaOut.csproj.CoreCompileInputs.cache
+C:\Users\Srinivas Ryakala\Desktop\dotnetcodes\ParaOut\ParaOut\obj\Debug\net9.0\ParaOut.dll
+C:\Users\Srinivas Ryakala\Desktop\dotnetcodes\ParaOut\ParaOut\obj\Debug\net9.0\refint\ParaOut.dll
+C:\Users\Srinivas Ryakala\Desktop\dotnetcodes\ParaOut\ParaOut\obj\Debug\net9.0\ParaOut.pdb
+C:\Users\Srinivas Ryakala\Desktop\dotnetcodes\ParaOut\ParaOut\obj\Debug\net9.0\ParaOut.genruntimeconfig.cache
+C:\Users\Srinivas Ryakala\Desktop\dotnetcodes\ParaOut\ParaOut\obj\Debug\net9.0\ref\ParaOut.dll
