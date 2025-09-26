@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ParaOut")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+91b09af981e6a8c7ed6ca1bc3fde72f147715be8")]
 [assembly: System.Reflection.AssemblyProductAttribute("ParaOut")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ParaOut")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
